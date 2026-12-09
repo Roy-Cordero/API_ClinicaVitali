@@ -1,0 +1,12 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Andr\u00E9s Rodr\u00EDguez",
+    "CedulaProfesional": "MED-12345",
+    "Especialidad": "Medicina General",
+    "Telefono": "88885555",
+    "Correo": "andres@gmail.com",
+    "HorarioConsulta": "Lunes a Viernes de 8:00 a.m. a 4:00 p.m.",
+    "Estado": "Activo"
+  }
+]

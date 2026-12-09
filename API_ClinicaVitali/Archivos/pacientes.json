@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Carlos Mora",
+    "Cedula": "123456789",
+    "Fecha_Nacimiento": "1995-05-20T00:00:00",
+    "Genero": "Masculino",
+    "Direccion": "Quesada",
+    "Telefono": "88889999",
+    "Correo": "carlos@gmail.com",
+    "Estado_Clinico": "Estable",
+    "Fecha_Registro": "2026-12-08T18:47:36.3827395-06:00"
+  }
+]
